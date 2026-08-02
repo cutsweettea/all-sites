@@ -1,0 +1,6 @@
+[submodule "site_v1_all"]
+	path = site_v1_all
+	url = https://github.com/cutsweettea/site_v1_all.git
+[submodule "site_v2_all"]
+	path = site_v2_all
+	url = https://github.com/cutsweettea/site_v2_all.git
